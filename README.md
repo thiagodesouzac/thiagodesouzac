@@ -2,9 +2,11 @@
 
 **`Desenvolvedor Salesforce`**
 
-Desenvolvedor Backend formado em Análise e Desenvolvimento de Sistemas pela Universidade Estácio, com experiência em projetos e-commerce B2B e B2C nos segmentos de varejo, educação e telecom, atuando como desenvolvedor SAP Commerce Hybris em grandes consultorias.
+Formado em Análise e Desenvolvimento de Sistemas e foco na construção de soluções na plataforma Salesforce, atuando com Apex, Lightning Web Components (LWC), Flow, automações, modelagem de dados, validações, segurança e integrações via APIs REST/SOAP.
 
-Atualmente, desenvolvo soluções no ecossistema Salesforce Cloud, com foco em automações, Apex, Lightning Web Components (LWC), Flows e integrações via APIs REST/SOAP.
+Tenho experiência prática no desenvolvimento de aplicações e processos no ecossistema Salesforce, criando soluções voltadas para CRM, atendimento e automação operacional, desde a estrutura de objetos e regras de negócio até a implementação de interfaces, fluxos automatizados, relatórios e dashboards. Busco oportunidades como Salesforce Developer para contribuir com desenvolvimento de funcionalidades escaláveis, integrações e melhoria contínua da experiência do usuário na plataforma.
+
+Minha trajetória anterior como desenvolvedor SAP Commerce Cloud (Hybris) em projetos B2B e B2C também agregou sólida base em desenvolvimento backend, e-commerce, arquitetura de sistemas e entendimento de processos de negócio em ambientes corporativos.
 
 Em constante evolução técnica através da plataforma [Trailhead](https://www.salesforce.com/trailblazer/thiago-desouza) e compartilhando minha trajetória profissional no [LinkedIn](https://www.linkedin.com/in/thiagodesouza-dev).
 
