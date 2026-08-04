@@ -2,11 +2,9 @@
 
 **`Desenvolvedor Salesforce`**
 
-Formado em Análise e Desenvolvimento de Sistemas e foco na construção de soluções na plataforma Salesforce, atuando com Apex, Lightning Web Components (LWC), Flow, automações, modelagem de dados, validações, segurança e integrações via APIs REST/SOAP.
+Formado em Análise e Desenvolvimento de Sistemas, minha trajetória iniciou como desenvolvedor SAP Commerce Cloud (Hybris) em projetos B2B e B2C também agregou sólida base em desenvolvimento backend, e-commerce, arquitetura de sistemas e entendimento de processos de negócio em ambientes corporativos.
 
-Tenho experiência prática no desenvolvimento de aplicações e processos no ecossistema Salesforce, criando soluções voltadas para CRM, atendimento e automação operacional, desde a estrutura de objetos e regras de negócio até a implementação de interfaces, fluxos automatizados, relatórios e dashboards. Busco oportunidades como Salesforce Developer para contribuir com desenvolvimento de funcionalidades escaláveis, integrações e melhoria contínua da experiência do usuário na plataforma.
-
-Minha trajetória anterior como desenvolvedor SAP Commerce Cloud (Hybris) em projetos B2B e B2C também agregou sólida base em desenvolvimento backend, e-commerce, arquitetura de sistemas e entendimento de processos de negócio em ambientes corporativos.
+Neste momento, atuo com Desenvolvedor Salesforce, integrando minha experiência profissional com as habilidades técnicas adquiridas. Tenho competência em linguagens e ferramentas, como Apex, LWC, SOQL, Triggers, Flows, Java, HTML, CSS, JavaScript, RESTful APIs, Git, Scrum, Jira, Confluence entre outros. Foco na construção de soluções na plataforma Salesforce, atuando com automações, modelagem de dados, validações, segurança e integrações via APIs REST/SOAP.
 
 Em constante evolução técnica através da plataforma [Trailhead](https://www.salesforce.com/trailblazer/thiago-desouza) e compartilhando minha trajetória profissional no [LinkedIn](https://www.linkedin.com/in/thiagodesouza-dev).
 
