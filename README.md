@@ -128,4 +128,4 @@ Em constante evolução técnica através da plataforma [Trailhead](https://www.
 
 # Projetos
 
-O CRM da Belle VetCare foi projetado para organizar e automatizar o processo de atendimento da clínica veterinária, desde o cadastro inicial do tutor e do pet até o agendamento e acompanhamento das consultas.Foco na centralização do cadastro de tutores, pets, veterinários e agendamentos, além da automação de processos operacionais da clínica e da criação de uma jornada digital de atendimento via bot.
+O CRM da Belle VetCare foi projetado para organizar e automatizar o processo de atendimento da clínica veterinária, desde o cadastro inicial do tutor e do pet até o agendamento e acompanhamento das consultas.Foco na centralização do cadastro de tutores, pets, veterinários e agendamentos, além da automação de processos operacionais da clínica e da criação de uma jornada digital de atendimento via Agent. (Veja a documentação do projeto https://github.com/thiagodesouzac/Projeto-CRM-Clinica-Belle-VetCare)
