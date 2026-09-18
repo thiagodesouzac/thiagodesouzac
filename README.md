@@ -2,9 +2,13 @@
 
 **`Desenvolvedor Salesforce`**
 
-Formado em Análise e Desenvolvimento de Sistemas, minha trajetória iniciou como desenvolvedor SAP Commerce Cloud (Hybris) em projetos B2B e B2C também agregou sólida base em desenvolvimento backend, e-commerce, arquitetura de sistemas e entendimento de processos de negócio em ambientes corporativos.
+Desenvolvedor de software com mais de 3 anos de experiência em desenvolvimento de aplicações corporativas de grande porte, atuando em consultorias globais como Accenture e NTT DATA em projetos para clientes como Claro, Hering e Pearson.
 
-Neste momento, atuo como Desenvolvedor e Administrador Salesforce, integrando minha experiência profissional com as habilidades técnicas adquiridas. Tenho competência em linguagens e ferramentas, como Apex, LWC, SOQL, Triggers, Flows, Java, HTML, CSS, JavaScript, RESTful APIs, Git, Scrum, Jira, Confluence entre outros. Foco na construção de soluções na plataforma Salesforce, atuando com automações, modelagem de dados, validações, segurança e integrações via APIs REST/SOAP.
+Atualmente direciono minha carreira para o ecossistema Salesforce, administrando e desenvolvendo soluções utilizando Apex, Lightning Web Components (LWC), SOQL, SOSL, Triggers, Flow Builder, Validation Rules, Permission Sets, Profiles, Sharing Rules, Role Hierarchy, Field-Level Security (FLS), Sales Cloud, Service Cloud e Agentforce.
+
+Possuo experiência prática na construção de aplicações completas na plataforma Salesforce, aplicando arquitetura orientada a objetos, automação de processos, desenvolvimento declarativo e programático, integrações REST API, Test Classes, Git/GitHub e boas práticas de desenvolvimento.
+
+Sou graduado em Análise e Desenvolvimento de Sistemas e busco oportunidades como Salesforce Developer Junior ou Salesforce Administrator, contribuindo com sólida experiência em desenvolvimento de software, aprendizado contínuo e forte capacidade de adaptação tecnológica.
 
 Em constante evolução técnica através da plataforma [Trailhead](https://www.salesforce.com/trailblazer/thiago-desouza) e compartilhando minha trajetória profissional no [LinkedIn](https://www.linkedin.com/in/thiagodesouza-dev).
 
