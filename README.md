@@ -2,13 +2,15 @@
 
 **`Desenvolvedor Salesforce`**
 
-Desenvolvedor de software com mais de 3 anos de experiência em desenvolvimento de aplicações corporativas de grande porte, atuando em consultorias globais como Accenture e NTT DATA em projetos para clientes como Claro, Hering e Pearson.
+Desenvolvedor Salesforce em projeto corporativo de grande porte numa consultoria global, atuando no desenvolvimento, na customização e na evolução de soluções na Service Cloud.
 
-Atualmente direciono minha carreira para o ecossistema Salesforce, administrando e desenvolvendo soluções utilizando Apex, Lightning Web Components (LWC), SOQL, SOSL, Triggers, Flow Builder, Validation Rules, Permission Sets, Profiles, Sharing Rules, Role Hierarchy, Field-Level Security (FLS), Sales Cloud, Service Cloud e Agentforce.
+No dia a dia, desenvolvo em Apex (com Triggers no padrão Handler), construo componentes em Lightning Web Components e integro a plataforma a outros sistemas via APIs REST. Também configuro a plataforma com Flows, Lightning App Builder e Approval Processes, e estruturo modelagem de dados e segurança de acesso (Profiles, Permission Sets, OWD, FLS Validation Rules e Sharing Rules). Tenho experiência no desenvolvimento de atendimento digital com Agentforce, utilizando Prompt Builder e Agent Actions integradas ao Salesforce Flow e ao modelo de dados da plataforma, apoiando a automação de etapas do atendimento.
 
-Possuo experiência prática na construção de aplicações completas na plataforma Salesforce, aplicando arquitetura orientada a objetos, automação de processos, desenvolvimento declarativo e programático, integrações REST API, Test Classes, Git/GitHub e boas práticas de desenvolvimento.
+Anteriormente, atuei por mais de 3 anos como Desenvolvedor SAP Commerce (Hybris) em e-commerce B2B e B2C nos segmentos de varejo, educação e telecomunicações. Lá desenvolvi backend, integrei sistemas e dei sustentação a aplicações em produção, o que me deu uma base sólida para trabalhar com integrações e resolução de problemas técnicos complexos.
 
-Sou graduado em Análise e Desenvolvimento de Sistemas e busco oportunidades como Salesforce Developer Junior ou Salesforce Administrator, contribuindo com sólida experiência em desenvolvimento de software, aprendizado contínuo e forte capacidade de adaptação tecnológica.
+Gosto de unir código limpo e boas práticas com um olhar para o negócio, entregando soluções escaláveis que simplificam processos e facilitam a rotina de quem usa a plataforma.
+
+Aberto a trocar experiências com quem atua no ecossistema Salesforce.
 
 Em constante evolução técnica através da plataforma [Trailhead](https://www.salesforce.com/trailblazer/thiago-desouza) e compartilhando minha trajetória profissional no [LinkedIn](https://www.linkedin.com/in/thiagodesouza-dev).
 
