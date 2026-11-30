@@ -4,7 +4,9 @@
 
 Desenvolvedor Salesforce em projeto corporativo de grande porte numa consultoria global, atuando no desenvolvimento, na customização e na evolução de soluções na Service Cloud.
 
-No dia a dia, desenvolvo em Apex (com Triggers no padrão Handler), construo componentes em Lightning Web Components e integro a plataforma a outros sistemas via APIs REST. Também configuro a plataforma com Flows, Lightning App Builder e Approval Processes, e estruturo modelagem de dados e segurança de acesso (Profiles, Permission Sets, OWD, FLS Validation Rules e Sharing Rules). Tenho experiência no desenvolvimento de atendimento digital com Agentforce, utilizando Prompt Builder e Agent Actions integradas ao Salesforce Flow e ao modelo de dados da plataforma, apoiando a automação de etapas do atendimento.
+No dia a dia, desenvolvo em Apex (com Triggers no padrão Handler), construo componentes em Lightning Web Components e integro a plataforma a outros sistemas via APIs REST. 
+
+Também configuro a plataforma com Flows, Lightning App Builder e Approval Processes, e estruturo modelagem de dados e segurança de acesso (Profiles, Permission Sets, OWD, FLS Validation Rules e Sharing Rules). Tenho experiência no desenvolvimento de atendimento digital com Agentforce, utilizando Prompt Builder e Agent Actions integradas ao Salesforce Flow e ao modelo de dados da plataforma, apoiando a automação de etapas do atendimento.
 
 Anteriormente, atuei por mais de 3 anos como Desenvolvedor SAP Commerce (Hybris) em e-commerce B2B e B2C nos segmentos de varejo, educação e telecomunicações. Lá desenvolvi backend, integrei sistemas e dei sustentação a aplicações em produção, o que me deu uma base sólida para trabalhar com integrações e resolução de problemas técnicos complexos.
 
